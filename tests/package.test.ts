@@ -2,12 +2,11 @@ import { expect, test } from "bun:test";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { qmlFolder } from "../src/index.ts";
-
+const qmlFolder = join(import.meta.dir, "../qml");
 const files = readdirSync(qmlFolder).filter((name) => name.endsWith(".qml"));
 const read = (name: string) => readFileSync(join(qmlFolder, name), "utf8");
 
-test("the exported folder holds the types", () => {
+test("the folder holds the types", () => {
   expect(files.toSorted()).toEqual(["TintText.qml", "TorphText.qml", "Travel.qml"]);
   expect(existsSync(join(qmlFolder, "qmldir"))).toBe(true);
 });

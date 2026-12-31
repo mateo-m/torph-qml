@@ -37,4 +37,6 @@ runs:
     - shell: bash
       run: bun run wiki check
     - shell: bash
-      run: bun run build && bun pm pack
+      run: |
+        bun pm pack
+        git archive --format=zip --prefix=torph/ --add-file=LICENSE -o "torph-qml-$(jq -r .version package.json).zip" HEAD:qml

@@ -1,10 +1,12 @@
 {
-  "wiki": "687adc077e9c1cd29ea1f1d99e7c7124a5820cc7",
+  "wiki": "d6f0abaccc434802723647272acc97d920586477",
   "pages": {
-    "Home": "e1b02ebbbf9a2b2f10243781",
-    "Numbers": "b91e68d0b0c3d768a7643409",
-    "Options": "f44ead96925e2dcd7fbe0f76",
-    "README": "bec43c20cde76df7c0cb40e9",
+    "Development": "f251f32081c2ca1aea674427",
+    "Getting-started": "9d815ecefe5bece0995e2393",
+    "Home": "6b3484507b9b0e21955259f5",
+    "Numbers": "2c619297e3e81f9fde0dffa5",
+    "Options": "5ef36d2e78f225e276a5b071",
+    "README": "4eede5ca25663cffda91d163",
     "Your-own-movements": "093f46eb1586f99aeaf97bf5"
   }
 }

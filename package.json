@@ -9,22 +9,16 @@
     "url": "git+ssh://git@github.com/mateo-m/torph-qml.git"
   },
   "files": [
-    "dist",
     "qml"
   ],
   "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
-    }
+    "./qml/*": "./qml/*"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc",
     "test": "bun test tests && bun run test:qml",
     "test:qml": "bun tools/run-qml-tests.ts tests",
-    "picture": "bun tools/run-qml-tests.ts tools/picture.qml",
-    "wiki": "bun run build && wiki-check"
+    "wiki": "wiki-check"
   },
   "devDependencies": {
     "@types/bun": "1.3.5",
