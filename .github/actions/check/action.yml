@@ -11,6 +11,9 @@ runs:
       run: |
         sudo apt-get update -qq
         sudo apt-get install -qq --no-install-recommends qml qtdeclarative5-dev-tools qml-module-qtqml qml-module-qtquick2 qml-module-qtquick-window2 qml-module-qttest fonts-dejavu-core
+    # The runners cannot create an OpenGL context.
+    - shell: bash
+      run: printf 'QT_QPA_PLATFORM=offscreen\nQT_QUICK_BACKEND=software\n' >> "$GITHUB_ENV"
     - shell: bash
       run: bun ci --ignore-scripts
     - shell: bash
