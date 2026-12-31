@@ -1,0 +1,22 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - run: test "$GITHUB_REF_NAME" = "v$(jq -r .version package.json)"
+      - uses: ./.github/actions/check
+      - run: gh release create "$GITHUB_REF_NAME" "torph-qml-${GITHUB_REF_NAME#v}.tgz" --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

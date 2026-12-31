@@ -1,0 +1,27 @@
+name: Check and pack
+description: Installs, checks the types, runs the tests, and packs the package.
+
+runs:
+  using: composite
+  steps:
+    - uses: oven-sh/setup-bun@v2
+      with:
+        bun-version: 1.4.5
+    - shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -qq --no-install-recommends qml qtdeclarative5-dev-tools qml-module-qtqml qml-module-qtquick2 qml-module-qtquick-window2 qml-module-qttest fonts-dejavu-core
+    - shell: bash
+      run: bun ci --ignore-scripts
+    - shell: bash
+      run: bun run typecheck
+    - shell: bash
+      run: bun run test
+    # The gallery runs until it is stopped. The tool ends by itself only when it cannot load the file.
+    - shell: bash
+      run: |
+        code=0
+        QT_QPA_PLATFORM=offscreen timeout 3 /usr/lib/qt5/bin/qml example/Gallery.qml || code=$?
+        test "$code" = 124
+    - shell: bash
+      run: bun run build && bun pm pack
