@@ -1,4 +1,4 @@
-# motion.js
+# Your own movements
 
 `motion.js` is the spring behind `TorphText`, `TintText`, and `Travel`. Import it to give your own Animators the same movement:
 

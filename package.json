@@ -1,7 +1,7 @@
 {
   "name": "torph-qml",
   "version": "0.1.0",
-  "description": "Text that morphs in QtQuick 2.15.",
+  "description": "A port of Torph by Lochie Axon to QtQuick 2.15: animated text morphing",
   "license": "UNLICENSED",
   "type": "module",
   "repository": {
