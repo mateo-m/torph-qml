@@ -26,5 +26,15 @@ runs:
         code=0
         QT_QPA_PLATFORM=offscreen timeout 3 /usr/lib/qt5/bin/qml example/Gallery.qml || code=$?
         test "$code" = 124
+    - id: lock
+      shell: bash
+      run: echo "wiki=$(jq -r .wiki wiki.lock.json)" >> "$GITHUB_OUTPUT"
+    - uses: actions/checkout@v6
+      with:
+        repository: ${{ github.repository }}.wiki
+        ref: ${{ steps.lock.outputs.wiki }}
+        path: .wiki
+    - shell: bash
+      run: bun run wiki check
     - shell: bash
       run: bun run build && bun pm pack

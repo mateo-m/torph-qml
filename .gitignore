@@ -1,5 +1,8 @@
 node_modules/
 dist/
 *.tgz
+!vendor/*.tgz
+.wiki/
+.wiki-examples/
 tests/server.js
 tools/__pycache__/

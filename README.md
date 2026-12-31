@@ -38,20 +38,20 @@ TorphText {
 }
 ```
 
-Each change of `text` morphs. The letters that stay slide to their new place, and the others fade. A change during another change starts from what is in view.
+A change of `text` morphs. The letters that stay slide to their new place, and the others fade. From or to an empty text, the label changes at once. A change during another change starts from what is in view.
 
 ### Numbers
 
 Numeric words morph by place value, as in Torph: digits roll in their place, and the symbols around them travel with the places they belong to. It is on by default, so any text with a number in it already animates this way.
 
 ```qml
-// 1,204 → 1,318 rolls the hundreds and tens, leaves the thousands alone
+// 1,204 → 1,318 rolls the hundreds, tens and units, leaves the thousands alone
 TorphText {
 	text: "$" + total.toLocaleString(Qt.locale("en"), "f", 0)
 }
 ```
 
-See [Numbers](docs/numbers.md).
+See [Numbers](https://github.com/mateo-m/torph-qml/wiki/Numbers).
 
 ### Alignment
 
@@ -81,17 +81,19 @@ Every movement uses one spring of 400 ms. `Travel` moves any item with it:
 
 ```qml
 Rectangle {
+	id: marker
+
 	width: 40
 	height: 4
 
 	Travel {
-		item: parent
+		item: marker
 		toX: list.currentIndex * 48
 	}
 }
 ```
 
-See [Options](docs/options.md) for the full API, and [Your own movements](docs/motion.md) for the functions of the spring.
+See [Options](https://github.com/mateo-m/torph-qml/wiki/Options) for the full API, and [Your own movements](https://github.com/mateo-m/torph-qml/wiki/Your-own-movements) for the functions of the spring.
 
 ## Compared with Torph
 
@@ -103,7 +105,7 @@ See [Options](docs/options.md) for the full API, and [Your own movements](docs/m
 | `duration`, `ease`, spring parameters | One fixed spring of 400 ms. |
 | Plugins, `cursorIndex`, `locale`, `decimals`, line breaks, animation callbacks | Not ported. |
 
-`TintText` and `Travel` are additions of this port. [Limits](docs/options.md#limits) lists what else to know.
+`TintText` and `Travel` are additions of this port. [Limits](https://github.com/mateo-m/torph-qml/wiki/Options#limits) lists what else to know.
 
 # Contributing
 
@@ -143,6 +145,14 @@ bun run build
 ```
 
 A tag `v<version>` makes a release.
+
+## Documentation
+
+The [wiki](https://github.com/mateo-m/torph-qml/wiki) has the documentation, and [wiki-check](https://github.com/mateo-m/wiki-check) keeps it equal to the code. Clone the wiki into `.wiki`, change the code and the pages together, then run:
+
+```sh
+bun run wiki eval
+```
 
 ## Found this useful?
 

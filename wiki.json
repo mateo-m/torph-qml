@@ -1,0 +1,67 @@
+{
+  "pages": {
+    "README": [
+      "qml/*",
+      "src/*",
+      "package.json",
+      "tools/run-qml-tests.ts",
+      ".github/workflows/release.yml",
+      ".github/actions/check/action.yml"
+    ],
+    "Home": [
+      "qml/qmldir",
+      "README.md"
+    ],
+    "Options": [
+      "qml/*"
+    ],
+    "Numbers": [
+      "qml/TorphText.qml",
+      "qml/morph.js"
+    ],
+    "Your-own-movements": [
+      "qml/motion.js",
+      "qml/*.qml"
+    ]
+  },
+  "code": [
+    "qml/*",
+    "src/*"
+  ],
+  "surface": [
+    {
+      "qml": "qml"
+    },
+    {
+      "script": "qml/motion.js"
+    },
+    {
+      "exports": "src/index.ts"
+    }
+  ],
+  "internal": [
+    "Travel.ready",
+    "Travel.across",
+    "Travel.down",
+    "Travel.size",
+    "Travel.put",
+    "Travel.go",
+    "stiffness",
+    "clamp",
+    "place",
+    "speed",
+    "when",
+    "spline",
+    "made",
+    "frame"
+  ],
+  "qml": {
+    "header": "import QtQuick 2.15\nimport \"torph\"",
+    "folders": {
+      "torph": "qml"
+    }
+  },
+  "inherited": [
+    "Travel.running"
+  ]
+}
