@@ -1,0 +1,32 @@
+{
+  "name": "torph-qml",
+  "version": "0.1.0",
+  "description": "Text that morphs in QtQuick 2.15.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/mateo-m/torph-qml.git"
+  },
+  "files": [
+    "dist",
+    "qml"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "test": "bun test tests && bun run test:qml",
+    "test:qml": "bun tools/run-qml-tests.ts tests",
+    "picture": "bun tools/run-qml-tests.ts tools/picture.qml"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.5",
+    "typescript": "5.9.3"
+  }
+}
