@@ -155,4 +155,4 @@ Thank Lochie: star [Torph](https://github.com/lochie/torph) and follow [Lochie o
 
 # License
 
-Torph is under the [MIT license](https://github.com/lochie/torph/blob/main/LICENSE), copyright (c) 2025 Lochie Axon. `qml/morph.js` holds its rules, with that notice at the top of the file. All other rights in this port are reserved.
+Torph is under the [MIT license](https://github.com/lochie/torph/blob/main/LICENSE), copyright (c) 2025 Lochie Axon. `qml/morph.js` holds its rules, with that notice at the top of the file. This port is under the [same license](LICENSE).
