@@ -47,15 +47,16 @@ Item {
             const now = Date.now(), seen = [], free = [];
             each(letter => {
                 const stays = letter.busy && letter.piece.kind >= 0;
-                if (stays) seen.push({ piece: letter.piece, legs: letter.legs, light: letter.light });
+                if (stays) seen.push({ letter: letter, piece: letter.piece, legs: letter.legs, light: letter.light });
                 // What leaves goes on leaving, unless a held key fills the line.
                 if (stays || !letter.busy || places.count > 40) free.push(letter);
             });
             const holder = place => seen.findIndex(({ piece }) => place >= piece.at && place < piece.at + piece.text.length);
             const measure = part => ruler.advanceWidth(part);
-            const pieces = Pieces.pieces(last, morph.text, measure, morph.align, holder);
+            const all = Pieces.pieces(last, morph.text, measure, morph.align, holder);
+            const pieces = all.filter(piece => !carryOn(piece, seen[piece.holder], free));
             reach = Math.max(moving ? reach : 0, measure(last), measure(morph.text)) + ruler.height;
-            rolling = moving && rolling || pieces.some(piece => piece.rise !== 0);
+            rolling = moving && rolling || all.some(piece => piece.rise !== 0);
             moving = true;
             // The letters stay for the next change, because building them is slow.
             while (free.length < pieces.length) {
@@ -67,6 +68,18 @@ Item {
                 else letter.drop();
             });
             finish();
+        }
+
+        // An animator that starts again stands still for a frame. That shows as a jerk just before a letter lands,
+        // so a letter that keeps its goal keeps its animators. It can lose the letters at its end.
+        function carryOn(piece, was, free) {
+            if (!was || piece.kind !== 0 || Math.abs(was.legs.x.to - piece.to) > 0.01 || !was.piece.text.startsWith(piece.text)) return false;
+            if (was.piece.text !== piece.text && was.legs.scale.from !== 1) return false;
+            const place = free.indexOf(was.letter);
+            if (place < 0) return false;
+            free.splice(place, 1);
+            was.letter.piece = piece;
+            return true;
         }
 
         function settle() {

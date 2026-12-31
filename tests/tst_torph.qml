@@ -42,16 +42,20 @@ Camera {
     function shootPlain(options) { return shoot(createTemporaryObject(plain, test, options)); }
     function hasInk(rows) { return rows.some(row => row.some(pixel => pixel !== 0xffffff)); }
 
-    // The place in the label of the letters that show this text.
-    function find(item, text, root) {
+    function findLetter(item, text) {
         for (let i = 0; i < item.children.length; i++) {
             const child = item.children[i];
             if (!child.visible) continue;
-            if (child.text !== undefined && child.text.trim() === text) return child.mapToItem(root, 0, 0);
-            const found = find(child, text, root);
+            if (child.text !== undefined && child.text.trim() === text) return child;
+            const found = findLetter(child, text);
             if (found) return found;
         }
         return null;
+    }
+    // The place in the label of the letters that show this text.
+    function find(item, text, root) {
+        const letter = findLetter(item, text);
+        return letter && letter.mapToItem(root, 0, 0);
     }
 
     function test_a_change_ends_as_a_plain_text_data() {
@@ -98,6 +102,22 @@ Camera {
         verify(x >= rest(turned - start) - 2 && x <= rest(turn - started) + 2, x);
         tryCompare(item, "moving", false);
         comparePixels(shoot(item), shootPlain({ text: "hello world" }));
+    }
+
+    function test_a_digit_that_keeps_its_goal_is_not_started_again() {
+        const item = createTemporaryObject(label, test, { text: "$2,045" });
+        item.text = "$1,204";
+        wait(60);
+        const landing = findLetter(item, "204");
+        const start = landing.legs.y.start;
+        verify(landing.running);
+        item.text = "$1,251";
+        compare(landing.text, "2");
+        compare(landing.legs.y.start, start);
+        verify(landing.running);
+        verify(!findLetter(item, "204"));
+        tryCompare(item, "moving", false);
+        comparePixels(shoot(item), shootPlain({ text: "$1,251" }));
     }
 
     function test_many_changes_in_a_row_end_on_the_last_text() {

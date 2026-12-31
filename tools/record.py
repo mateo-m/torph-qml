@@ -1,12 +1,15 @@
 """Records the example into docs/: one loop of the gallery, and parts of it for the wiki.
 
 Needs PyQt5 and ffmpeg. Qt gets a clock that moves by one step for each frame, so a slow computer
-records the same frames as a fast one.
+records the same frames as a fast one. The recorded copy of the package reads that clock too: QML does not
+let a program replace Date.now(), and with the real time an interrupted letter would jump.
 """
 
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
@@ -15,7 +18,6 @@ os.environ["QSG_RENDER_LOOP"] = "windows"
 
 from PyQt5.QtCore import Qt, QUrl
 from PyQt5.QtGui import QGuiApplication, QImage
-from PyQt5.QtQml import QJSValue
 from PyQt5.QtQuick import QQuickView
 
 # Qt moves the clock by 16 ms for each frame.
@@ -34,9 +36,11 @@ PARTS = {
 STAGE = """
 import QtQuick 2.15
 import "example"
+import "qml/motion.js" as Motion
 
 Item {
     property real seconds: 0
+    onSecondsChanged: Motion.time = 1000 * seconds
 
     width: 960 * %d
     height: 540 * %d
@@ -64,16 +68,19 @@ def start_encoder(name, area):
 
 app = QGuiApplication(sys.argv)
 view = QQuickView()
-# motion.js reads Date.now() when a change interrupts another one.
-set_time = view.engine().evaluate("(() => { let time = 1e12; Date.now = () => time; return value => { time = value; }; })()")
 view.setFlags(Qt.Tool | Qt.FramelessWindowHint | Qt.WindowDoesNotAcceptFocus | Qt.WindowTransparentForInput)
 view.setColor(Qt.black)
-stage = root / "stage.qml"
-stage.write_text(STAGE, encoding="utf-8")
-try:
-    view.setSource(QUrl.fromLocalFile(str(stage)))
-finally:
-    stage.unlink()
+with tempfile.TemporaryDirectory() as folder:
+    copy = Path(folder)
+    for name in ("qml", "example"):
+        shutil.copytree(root / name, copy / name)
+    for file in (copy / "qml").iterdir():
+        code = file.read_text(encoding="utf-8")
+        file.write_text(code.replace("Date.now()", "time" if file.name == "motion.js" else "Motion.time"), encoding="utf-8")
+    with open(copy / "qml/motion.js", "a", encoding="utf-8") as file:
+        file.write("var time = 1;\n")
+    (copy / "stage.qml").write_text(STAGE, encoding="utf-8")
+    view.setSource(QUrl.fromLocalFile(str(copy / "stage.qml")))
 if view.status() != QQuickView.Ready:
     sys.exit("\n".join(error.toString() for error in view.errors()))
 
@@ -86,7 +93,6 @@ taken = 0
 def take():
     global taken
     seconds = view.rootObject().property("seconds")
-    set_time.call([QJSValue(1e12 + seconds * 1000)])
     if taken < frames and seconds >= LEAD + taken / RATE:
         image = view.grabWindow().convertToFormat(QImage.Format_RGB32)
         bits = image.constBits()

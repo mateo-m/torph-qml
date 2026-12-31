@@ -62,5 +62,10 @@
   },
   "inherited": [
     "Travel.running"
+  ],
+  "external": ["disabled", "respectReducedMotion", "ease", "cursorIndex", "locale", "decimals", "toLocaleString", "family", "fontSizeMode", "style", "styleColor"],
+  "facts": [
+    {"page": "Getting-started", "says": "one spring of 400 ms", "file": "qml/motion.js", "code": "var duration = 400;"},
+    {"page": "Your-own-movements", "says": "each movement: 400 ms", "file": "qml/motion.js", "code": "var duration = 400;"}
   ]
 }
