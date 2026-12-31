@@ -1,42 +1,20 @@
 {
-  "pages": {
-    "README": [
-      "qml/*"
-    ],
-    "Home": [
-      "qml/qmldir"
-    ],
-    "Getting-started": [
-      "qml/*"
-    ],
-    "Options": [
-      "qml/*"
-    ],
-    "Numbers": [
-      "qml/TorphText.qml",
-      "qml/morph.js"
-    ],
-    "Your-own-movements": [
-      "qml/motion.js",
-      "qml/*.qml"
-    ],
-    "Development": [
-      "package.json",
-      "tools/*",
-      ".github/workflows/release.yml",
-      ".github/actions/check/action.yml"
-    ]
-  },
-  "code": [
-    "qml/*"
-  ],
-  "surface": [
+  "api": [
     {
       "qml": "qml"
     },
     {
       "script": "qml/motion.js"
     }
+  ],
+  "ignore": [
+    "tests",
+    "example",
+    "tools",
+    "vendor",
+    "tsconfig.json",
+    "package.json#devDependencies",
+    "docs"
   ],
   "internal": [
     "Travel.ready",
@@ -45,27 +23,51 @@
     "Travel.size",
     "Travel.put",
     "Travel.go",
-    "stiffness",
-    "clamp",
-    "place",
-    "speed",
-    "when",
-    "spline",
-    "made",
-    "frame"
+    "motion.js.stiffness",
+    "motion.js.clamp",
+    "motion.js.place",
+    "motion.js.speed",
+    "motion.js.when",
+    "motion.js.spline",
+    "motion.js.made",
+    "motion.js.frame"
   ],
-  "qml": {
+  "external": {
+    "Qt": [
+      "font.*",
+      "fontSizeMode",
+      "style",
+      "styleColor"
+    ],
+    "Torph": [
+      "disabled",
+      "respectReducedMotion",
+      "ease",
+      "cursorIndex",
+      "locale",
+      "decimals"
+    ],
+    "JavaScript": [
+      "toLocaleString"
+    ],
+    "Ubuntu": [
+      "qtdeclarative5-dev-tools",
+      "qml-module-qtqml",
+      "qml-module-qtquick2",
+      "qml-module-qtquick-window2",
+      "qml-module-qttest"
+    ]
+  },
+  "examples": {
     "header": "import QtQuick 2.15\nimport \"torph\"",
     "folders": {
       "torph": "qml"
+    },
+    "values": {
+      "installed": "false",
+      "isOnline": "true",
+      "list": "({ currentIndex: 0 })",
+      "total": "1204"
     }
-  },
-  "inherited": [
-    "Travel.running"
-  ],
-  "external": ["disabled", "respectReducedMotion", "ease", "cursorIndex", "locale", "decimals", "toLocaleString", "family", "fontSizeMode", "style", "styleColor"],
-  "facts": [
-    {"page": "Getting-started", "says": "one spring of 400 ms", "file": "qml/motion.js", "code": "var duration = 400;"},
-    {"page": "Your-own-movements", "says": "each movement: 400 ms", "file": "qml/motion.js", "code": "var duration = 400;"}
-  ]
+  }
 }

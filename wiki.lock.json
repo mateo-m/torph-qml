@@ -1,12 +1,578 @@
 {
-  "wiki": "ecd578876c484f602f79615ca4ddb16fcb2bfddb",
-  "pages": {
-    "Development": "a7a4c8085a00fa24167e28dc",
-    "Getting-started": "232f8bd0e6059be183bfc487",
-    "Home": "6b3484507b9b0e21955259f5",
-    "Numbers": "f32fec61d8dbdbe819251273",
-    "Options": "b47a53495d2195b4a601e3f6",
-    "README": "390c9f1f2924b6755ed924c1",
-    "Your-own-movements": "fa47312e7f249c07020a33a0"
+ "wiki": "c6c7e9d6dddcec72004341a7baabf89db052d8eb",
+ "sections": {
+  "Development": {
+   "text": "e8b9f51a1c2c",
+   "code": {
+    ".github/actions/check/action.yml#description": "b2447dad1205",
+    ".github/actions/check/action.yml#name": "332d19302b0a",
+    ".github/actions/check/action.yml#runs.steps": "5d89c548b4cf",
+    ".github/actions/check/action.yml#runs.using": "d2d4cf08a4be",
+    ".github/workflows/ci.yml#concurrency.cancel-in-progress": "b5bea41b6c62",
+    ".github/workflows/ci.yml#concurrency.group": "ab6a7f277b23",
+    ".github/workflows/ci.yml#jobs.check": "0e56eae59ee3",
+    ".github/workflows/ci.yml#name": "b20c89e9a85d",
+    ".github/workflows/ci.yml#on.pull_request": "74234e98afe7",
+    ".github/workflows/ci.yml#on.workflow_call": "74234e98afe7",
+    ".github/workflows/ci.yml#permissions.contents": "6f3658822a73",
+    ".github/workflows/release.yml#jobs.release": "da007f778d5a",
+    ".github/workflows/release.yml#name": "3c449ba17a33",
+    ".github/workflows/release.yml#on.push": "b8aee65b54d6",
+    ".github/workflows/release.yml#permissions.contents": "6f3658822a73",
+    "package.json#description": "55c02db7ebd8",
+    "package.json#exports.\"./qml/*\"": "d831fc84b0b3",
+    "package.json#files": "503075430b76",
+    "package.json#license": "529fc91e3f97",
+    "package.json#name": "00bf0c626008",
+    "package.json#repository.type": "0649df1501d6",
+    "package.json#repository.url": "1d83bfa6e282",
+    "package.json#scripts.\"test:qml\"": "2a0134f8a09a",
+    "package.json#scripts.test": "de0d99a32134",
+    "package.json#scripts.typecheck": "65f5c1f73656",
+    "package.json#scripts.wiki": "5fe9a8e9ca34",
+    "package.json#type": "51b03279c071",
+    "package.json#version": "e3b0c44298fc"
+   }
+  },
+  "Development#example": {
+   "text": "472c06af88d4",
+   "code": {
+    "example/Gallery.qml": "971579e17b38",
+    "example/Gallery.qml#Column": "3727e38aaff1",
+    "example/Gallery.qml#Column.Item": "5b58f8b38da2",
+    "example/Gallery.qml#Column.Item.Row": "95110d74c4c0",
+    "example/Gallery.qml#Column.Item.Row.Repeater": "46e7bee121f1",
+    "example/Gallery.qml#Column.Item.Row.Repeater.model": "e14501e56bec",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab": "c1470f23bb3c",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.Travel": "d2b98fb53714",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.Travel.item": "398b6dfa480f",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.Travel.toY": "72259644f27f",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.height": "9f6b1290bd1e",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.isPicked": "252b15c3bf6d",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.width": "c32e1ee95dd2",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.word": "c002b4b74dfa",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.word.color": "8f08bbc5eed6",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.word.colorDuration": "885883e10fdb",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.word.font.pixelSize": "d28188aa7686",
+    "example/Gallery.qml#Column.Item.Row.Repeater.tab.word.text": "48ba97c445b6",
+    "example/Gallery.qml#Column.Item.Row.anchors.verticalCenter": "63f09e21cdab",
+    "example/Gallery.qml#Column.Item.Row.spacing": "79139503e233",
+    "example/Gallery.qml#Column.Item.Row.x": "c8f6f7c4843c",
+    "example/Gallery.qml#Column.Item.Text": "71988c4d8e08",
+    "example/Gallery.qml#Column.Item.Text.anchors.verticalCenter": "63f09e21cdab",
+    "example/Gallery.qml#Column.Item.Text.color": "dde7d58dcb16",
+    "example/Gallery.qml#Column.Item.Text.font.pixelSize": "d4cfc02bf1f3",
+    "example/Gallery.qml#Column.Item.Text.text": "0751c5fb904d",
+    "example/Gallery.qml#Column.Item.height": "a78e4f342e6d",
+    "example/Gallery.qml#Column.Item.width": "f393c8179557",
+    "example/Gallery.qml#Column.Repeater": "46e7bee121f1",
+    "example/Gallery.qml#Column.Repeater.Item": "66089a245200",
+    "example/Gallery.qml#Column.Repeater.Item.Text": "71988c4d8e08",
+    "example/Gallery.qml#Column.Repeater.Item.Text.anchors.verticalCenter": "63f09e21cdab",
+    "example/Gallery.qml#Column.Repeater.Item.Text.color": "dde7d58dcb16",
+    "example/Gallery.qml#Column.Repeater.Item.Text.font.pixelSize": "d4cfc02bf1f3",
+    "example/Gallery.qml#Column.Repeater.Item.Text.text": "c47a7d449b27",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText": "b03d92960402",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.align": "38c3c9670c8f",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.anchors.verticalCenter": "63f09e21cdab",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.color": "6558efa1f7a5",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.font.pixelSize": "d28188aa7686",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.text": "990fb16fa7bc",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.width": "eb51d520966d",
+    "example/Gallery.qml#Column.Repeater.Item.TorphText.x": "c8f6f7c4843c",
+    "example/Gallery.qml#Column.Repeater.Item.height": "a78e4f342e6d",
+    "example/Gallery.qml#Column.Repeater.Item.width": "f393c8179557",
+    "example/Gallery.qml#Column.Repeater.model": "bb63c26ac203",
+    "example/Gallery.qml#Column.x": "cc9aee7e53e6",
+    "example/Gallery.qml#Column.y": "4cbd0ebfcb8e",
+    "example/Gallery.qml#Component.onCompleted": "725b9015e192",
+    "example/Gallery.qml#Component.onDestruction": "421a74af87a7",
+    "example/Gallery.qml#Timer": "cdeec2b374c1",
+    "example/Gallery.qml#Timer.interval": "9bea214cf93b",
+    "example/Gallery.qml#Timer.onTriggered": "03f8de7a8e42",
+    "example/Gallery.qml#Timer.repeat": "cef7615415ae",
+    "example/Gallery.qml#Timer.running": "81c651540419",
+    "example/Gallery.qml#beat": "400012aae5ff",
+    "example/Gallery.qml#beat.enabled": "47c18df04bdd",
+    "example/Gallery.qml#beat.onAfterAnimating": "e733096ad573",
+    "example/Gallery.qml#beat.target": "2e67d1f484a8",
+    "example/Gallery.qml#color": "9b48754b6364",
+    "example/Gallery.qml#height": "253b2ab43cf8",
+    "example/Gallery.qml#playing": "5313e6a9a615",
+    "example/Gallery.qml#rows": "2a1c978841a5",
+    "example/Gallery.qml#tick": "5f2bba32514d",
+    "example/Gallery.qml#width": "09d4e9e1334d"
+   }
+  },
+  "Development#recordings": {
+   "text": "dc5cd68b10de",
+   "code": {
+    "tools/record.py": "ae287b176e79",
+    "tools/record.py#LEAD": "0d6263a9581c",
+    "tools/record.py#LOOP": "e1fd43807a60",
+    "tools/record.py#PARTS": "5132f20f9939",
+    "tools/record.py#RATE": "863876778954",
+    "tools/record.py#SCALE": "ebb393de8b5a",
+    "tools/record.py#STAGE": "1284097fa4bf",
+    "tools/record.py#app": "c86ede1e2fe1",
+    "tools/record.py#encoders": "134e4e55d35d",
+    "tools/record.py#frames": "6ff0b03a795e",
+    "tools/record.py#root": "8d7fb9a70530",
+    "tools/record.py#start_encoder": "1f0358acc735",
+    "tools/record.py#take": "2b255f404b8f",
+    "tools/record.py#taken": "b3a758989f25",
+    "tools/record.py#view": "6881605f426d"
+   }
+  },
+  "Development#release": {
+   "text": "c4b6f6e4bf04",
+   "code": {
+    "package.json#version": "e3b0c44298fc"
+   }
+  },
+  "Development#test": {
+   "text": "30d965fcf6ed",
+   "code": {
+    "package.json#scripts.test": "de0d99a32134",
+    "package.json#scripts.typecheck": "65f5c1f73656"
+   }
+  },
+  "Development#this-wiki": {
+   "text": "ba35b055b3bf",
+   "code": {
+    ".github/workflows/wiki.yml#concurrency": "259a98e30b61",
+    ".github/workflows/wiki.yml#jobs.check": "595ccd2d6163",
+    ".github/workflows/wiki.yml#jobs.edits": "29ba9d9466e7",
+    ".github/workflows/wiki.yml#jobs.publish": "3adbfadae75d",
+    ".github/workflows/wiki.yml#name": "e31fc311a4e6",
+    ".github/workflows/wiki.yml#on.gollum": "74234e98afe7",
+    ".github/workflows/wiki.yml#on.push": "cb81c466687e",
+    ".github/workflows/wiki.yml#permissions.contents": "6f3658822a73"
+   }
+  },
+  "Getting-started#alignment": {
+   "text": "aa24a2b08152",
+   "code": {
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#align": "06a23c0773c8",
+    "qml/TorphText.qml#text": "97b2509c1f35",
+    "qml/morph.js": "2c52e547dfb8",
+    "qml/morph.js#ALIKE": "b1e5bc8c7b6a",
+    "qml/morph.js#GROUP": "973c51c918c4",
+    "qml/morph.js#NUMBER": "3d26e3599d2f",
+    "qml/morph.js#digits": "44b3fab4244b",
+    "qml/morph.js#isDigit": "de47ed3659bd",
+    "qml/morph.js#isNumber": "b7d571ccabfa",
+    "qml/morph.js#match": "0a10b0b79a36",
+    "qml/morph.js#pieces": "61d90bda547a",
+    "qml/morph.js#rolls": "5605a47eb717",
+    "qml/morph.js#shared": "b89850708677",
+    "qml/morph.js#words": "d252a6656c4f",
+    "qml/motion.js#clamp": "46a67fdc3caf",
+    "qml/motion.js#fade": "3004e8ccad12",
+    "qml/motion.js#made": "8b38a2ddada1",
+    "qml/motion.js#place": "210035671d24",
+    "qml/motion.js#speed": "3d2ab8839645",
+    "qml/motion.js#spline": "fa7180c2af30",
+    "qml/motion.js#stiffness": "0a6bdcb6547e",
+    "qml/motion.js#when": "1ce5177ce3b4"
+   }
+  },
+  "Getting-started#colours": {
+   "text": "470c6eeb4eaf",
+   "code": {
+    "qml/TintText.qml": "d36afb4bb09b"
+   }
+  },
+  "Getting-started#compared-with-torph": {
+   "text": "0795fb478c57",
+   "code": {
+    "qml/TintText.qml": "d36afb4bb09b",
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#still": "99a6671996bc",
+    "qml/Travel.qml": "7e4a99d6718e",
+    "qml/morph.js": "2c52e547dfb8",
+    "qml/motion.js#duration": "bc985e96263b"
+   }
+  },
+  "Getting-started#install": {
+   "text": "01bdbcd842d4",
+   "code": {
+    "package.json#files": "503075430b76",
+    "qml/qmldir": "31820ffeda1a"
+   }
+  },
+  "Getting-started#requirements": {
+   "text": "f7a760bb9528",
+   "code": {
+    "example/Gallery.qml#Column.Repeater.Item.TorphText": "b03d92960402",
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/morph.js": "2c52e547dfb8",
+    "tests/tst_tint.qml#label.TorphText": "b03d92960402",
+    "tests/tst_torph.qml#label.TorphText": "b03d92960402",
+    "tests/tst_torph.qml#tightLabel.TorphText": "b03d92960402"
+   }
+  },
+  "Getting-started#spring-animations": {
+   "text": "37ed4812e0ad",
+   "code": {
+    "qml/Travel.qml": "7e4a99d6718e",
+    "qml/Travel.qml#item": "71d775ef7a2f",
+    "qml/Travel.qml#toX": "8c0bceb8bdb4",
+    "qml/motion.js#duration": "bc985e96263b"
+   }
+  },
+  "Getting-started#usage": {
+   "text": "3e00c449fee1",
+   "code": {
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#text": "97b2509c1f35",
+    "qml/morph.js": "2c52e547dfb8"
+   }
+  },
+  "Home": {
+   "text": "bdea2f38a477",
+   "code": {
+    "qml/TintText.qml": "d36afb4bb09b",
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/Travel.qml": "7e4a99d6718e",
+    "qml/morph.js": "2c52e547dfb8"
+   }
+  },
+  "Numbers#formatting": {
+   "text": "59691cab4880",
+   "code": {
+    "qml/TorphText.qml#text": "97b2509c1f35"
+   }
+  },
+  "Numbers#input-fields": {
+   "text": "74d6c500af1b",
+   "code": {
+    "qml/TorphText.qml#still": "99a6671996bc",
+    "qml/Travel.qml#still": "99a6671996bc"
+   }
+  },
+  "Numbers#longer-and-shorter-numbers": {
+   "text": "fbc82c29822f",
+   "code": {
+    "qml/TintText.qml#colorDuration": "66f44366cf84",
+    "qml/TorphText.qml#colorDuration": "66f44366cf84"
+   }
+  },
+  "Numbers#numbers": {
+   "text": "5f7e6f68cf2f",
+   "code": {
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#text": "97b2509c1f35",
+    "qml/morph.js": "2c52e547dfb8"
+   }
+  },
+  "Options#limits": {
+   "text": "cdf256765aa1",
+   "code": {
+    "qml/TorphText.qml#align": "06a23c0773c8"
+   }
+  },
+  "Options#options": {
+   "text": "28e57302f86c",
+   "code": {}
+  },
+  "Options#tinttext": {
+   "text": "8a54ecb70199",
+   "code": {
+    "qml/TintText.qml": "d36afb4bb09b",
+    "qml/TintText.qml#Component.onCompleted": "43c7a6fb9074",
+    "qml/TintText.qml#before": "9db99fc969c9",
+    "qml/TintText.qml#before.anchors.fill": "1026e0881d85",
+    "qml/TintText.qml#before.bottomPadding": "bfb0e8d31d4d",
+    "qml/TintText.qml#before.elide": "f490043768c8",
+    "qml/TintText.qml#before.font": "949b01f994c6",
+    "qml/TintText.qml#before.horizontalAlignment": "2db4b9bd5681",
+    "qml/TintText.qml#before.last": "7705127713af",
+    "qml/TintText.qml#before.leftPadding": "ec0bf52b07ac",
+    "qml/TintText.qml#before.lineHeight": "7718b0ed9360",
+    "qml/TintText.qml#before.lineHeightMode": "50edcb18580c",
+    "qml/TintText.qml#before.maximumLineCount": "258dc96b9ca4",
+    "qml/TintText.qml#before.ready": "26ad3c336137",
+    "qml/TintText.qml#before.renderType": "34dccc01bd1a",
+    "qml/TintText.qml#before.rightPadding": "0e3e17e6149e",
+    "qml/TintText.qml#before.text": "40ed68c4f6eb",
+    "qml/TintText.qml#before.textFormat": "7056fbacb503",
+    "qml/TintText.qml#before.topPadding": "7a88a15f4716",
+    "qml/TintText.qml#before.verticalAlignment": "baf7b4c9b220",
+    "qml/TintText.qml#before.visible": "0e85267f7d23",
+    "qml/TintText.qml#before.wrapMode": "ac64971db309",
+    "qml/TintText.qml#colorDuration": "66f44366cf84",
+    "qml/TintText.qml#fade": "d8041dcd1dd3",
+    "qml/TintText.qml#fade.target": "bb32c0edc279",
+    "qml/TintText.qml#fade.to": "57a2da4e6845",
+    "qml/TintText.qml#onColorChanged": "22bfb86d460c"
+   }
+  },
+  "Options#torphtext": {
+   "text": "8151e357daa4",
+   "code": {
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#align": "06a23c0773c8",
+    "qml/TorphText.qml#bottomPadding": "95fe07651ff8",
+    "qml/TorphText.qml#color": "27266ba5b0f2",
+    "qml/TorphText.qml#colorDuration": "66f44366cf84",
+    "qml/TorphText.qml#font": "8ed3217efa6f",
+    "qml/TorphText.qml#implicitHeight": "c68c5718fc6c",
+    "qml/TorphText.qml#implicitWidth": "e6a7f9de7914",
+    "qml/TorphText.qml#inner": "613162331b21",
+    "qml/TorphText.qml#inner.carryOn": "c33537d0d1dd",
+    "qml/TorphText.qml#inner.each": "3e0bbd920309",
+    "qml/TorphText.qml#inner.finish": "7aa124b38569",
+    "qml/TorphText.qml#inner.last": "fade82cfc0ed",
+    "qml/TorphText.qml#inner.moving": "7c61e9040fb8",
+    "qml/TorphText.qml#inner.reach": "6cff7f8a2235",
+    "qml/TorphText.qml#inner.rolling": "3728b7434dba",
+    "qml/TorphText.qml#inner.settle": "b421b4445401",
+    "qml/TorphText.qml#inner.turn": "18f180af07b9",
+    "qml/TorphText.qml#line": "e43ee5fb5d9d",
+    "qml/TorphText.qml#line.Item": "652bcc3a4784",
+    "qml/TorphText.qml#line.Item.places": "6a77417cd19a",
+    "qml/TorphText.qml#line.Item.places.letter": "261e50973985",
+    "qml/TorphText.qml#line.Item.places.letter.bottomPadding": "c8a283035ac2",
+    "qml/TorphText.qml#line.Item.places.letter.busy": "4295eead01a0",
+    "qml/TorphText.qml#line.Item.places.letter.color": "a25f7dd7b5c6",
+    "qml/TorphText.qml#line.Item.places.letter.drop": "0c6500d24098",
+    "qml/TorphText.qml#line.Item.places.letter.fade": "7c64f620c0e3",
+    "qml/TorphText.qml#line.Item.places.letter.fade.bend": "51b9085a6820",
+    "qml/TorphText.qml#line.Item.places.letter.fade.duration": "c600df78f17c",
+    "qml/TorphText.qml#line.Item.places.letter.fade.easing.bezierCurve": "5339d485c0b8",
+    "qml/TorphText.qml#line.Item.places.letter.fade.easing.type": "be64a6d09c4b",
+    "qml/TorphText.qml#line.Item.places.letter.fade.from": "b31def6d6022",
+    "qml/TorphText.qml#line.Item.places.letter.fade.target": "56eb92d858a4",
+    "qml/TorphText.qml#line.Item.places.letter.fade.to": "21b4ab07df23",
+    "qml/TorphText.qml#line.Item.places.letter.font": "9eff3e911806",
+    "qml/TorphText.qml#line.Item.places.letter.go": "f6c3960d34ff",
+    "qml/TorphText.qml#line.Item.places.letter.legs": "4eb0cc46b31c",
+    "qml/TorphText.qml#line.Item.places.letter.light": "7213497b3e88",
+    "qml/TorphText.qml#line.Item.places.letter.lineHeight": "1eed569d7dc2",
+    "qml/TorphText.qml#line.Item.places.letter.lineHeightMode": "2e90318a4e6e",
+    "qml/TorphText.qml#line.Item.places.letter.onRunningChanged": "b778038674d4",
+    "qml/TorphText.qml#line.Item.places.letter.piece": "d50639480ce2",
+    "qml/TorphText.qml#line.Item.places.letter.renderType": "ec03c96f199f",
+    "qml/TorphText.qml#line.Item.places.letter.run": "50537082e911",
+    "qml/TorphText.qml#line.Item.places.letter.run.item": "4d20ae0c14f1",
+    "qml/TorphText.qml#line.Item.places.letter.running": "4f4715a48d52",
+    "qml/TorphText.qml#line.Item.places.letter.text": "7ba90e0e11a1",
+    "qml/TorphText.qml#line.Item.places.letter.textFormat": "420b6f8ae3b7",
+    "qml/TorphText.qml#line.Item.places.letter.topPadding": "5db968f6dbea",
+    "qml/TorphText.qml#line.Item.places.letter.visible": "e6cc5ebe2251",
+    "qml/TorphText.qml#line.Item.places.model": "917db18bdc85",
+    "qml/TorphText.qml#line.Item.x": "533bf1402fa2",
+    "qml/TorphText.qml#line.Item.y": "b98668743b9b",
+    "qml/TorphText.qml#line.above": "51c85fb263ca",
+    "qml/TorphText.qml#line.below": "439d10813f01",
+    "qml/TorphText.qml#line.clip": "f6750568b03e",
+    "qml/TorphText.qml#line.height": "b450a55e86f6",
+    "qml/TorphText.qml#line.width": "4f4ade93323c",
+    "qml/TorphText.qml#line.x": "328ec7118b58",
+    "qml/TorphText.qml#line.y": "e0482e0f69d3",
+    "qml/TorphText.qml#lineHeight": "99c2b3071a7e",
+    "qml/TorphText.qml#lineHeightMode": "03778dd54b20",
+    "qml/TorphText.qml#moving": "baeebb0ae5d0",
+    "qml/TorphText.qml#onTextChanged": "b82e1327830a",
+    "qml/TorphText.qml#renderType": "121f22b378e0",
+    "qml/TorphText.qml#ruler": "8ae4d6bc000e",
+    "qml/TorphText.qml#ruler.font": "188a2e2a6fe9",
+    "qml/TorphText.qml#still": "99a6671996bc",
+    "qml/TorphText.qml#stock": "9741c068e332",
+    "qml/TorphText.qml#text": "97b2509c1f35",
+    "qml/TorphText.qml#topPadding": "f04e57f52d54",
+    "qml/TorphText.qml#word": "c002b4b74dfa",
+    "qml/TorphText.qml#word.anchors.verticalCenter": "af839b3fa273",
+    "qml/TorphText.qml#word.bottomPadding": "c8a283035ac2",
+    "qml/TorphText.qml#word.color": "a25f7dd7b5c6",
+    "qml/TorphText.qml#word.colorDuration": "289b88495383",
+    "qml/TorphText.qml#word.font": "9eff3e911806",
+    "qml/TorphText.qml#word.lineHeight": "1eed569d7dc2",
+    "qml/TorphText.qml#word.lineHeightMode": "2e90318a4e6e",
+    "qml/TorphText.qml#word.renderType": "ec03c96f199f",
+    "qml/TorphText.qml#word.text": "d1c8eb8bfd41",
+    "qml/TorphText.qml#word.textFormat": "420b6f8ae3b7",
+    "qml/TorphText.qml#word.topPadding": "5db968f6dbea",
+    "qml/TorphText.qml#word.visible": "da3ac3d5d5a2",
+    "qml/TorphText.qml#word.x": "c7686fb44028",
+    "qml/Travel.qml#across": "26edd82e8e2b",
+    "qml/Travel.qml#down": "ab02b0203401",
+    "qml/Travel.qml#go": "8e21bf522e89",
+    "qml/Travel.qml#put": "22ae3e6c1e37",
+    "qml/Travel.qml#ready": "26ad3c336137",
+    "qml/Travel.qml#size": "04eda80807ec",
+    "qml/morph.js": "2c52e547dfb8",
+    "qml/morph.js#ALIKE": "b1e5bc8c7b6a",
+    "qml/morph.js#GROUP": "973c51c918c4",
+    "qml/morph.js#NUMBER": "3d26e3599d2f",
+    "qml/morph.js#digits": "44b3fab4244b",
+    "qml/morph.js#isDigit": "de47ed3659bd",
+    "qml/morph.js#isNumber": "b7d571ccabfa",
+    "qml/morph.js#match": "0a10b0b79a36",
+    "qml/morph.js#pieces": "61d90bda547a",
+    "qml/morph.js#rolls": "5605a47eb717",
+    "qml/morph.js#shared": "b89850708677",
+    "qml/morph.js#words": "d252a6656c4f",
+    "qml/motion.js#clamp": "46a67fdc3caf",
+    "qml/motion.js#fade": "3004e8ccad12",
+    "qml/motion.js#made": "8b38a2ddada1",
+    "qml/motion.js#place": "210035671d24",
+    "qml/motion.js#speed": "3d2ab8839645",
+    "qml/motion.js#spline": "fa7180c2af30",
+    "qml/motion.js#stiffness": "0a6bdcb6547e",
+    "qml/motion.js#when": "1ce5177ce3b4"
+   }
+  },
+  "Options#travel": {
+   "text": "9ec481a68241",
+   "code": {
+    "qml/TorphText.qml#line.Item": "652bcc3a4784",
+    "qml/Travel.qml": "7e4a99d6718e",
+    "qml/Travel.qml#Component.onCompleted": "0e99c4db0065",
+    "qml/Travel.qml#ScaleAnimator": "41ce1668f6fd",
+    "qml/Travel.qml#ScaleAnimator.duration": "c600df78f17c",
+    "qml/Travel.qml#ScaleAnimator.easing.bezierCurve": "7f0162658bbe",
+    "qml/Travel.qml#ScaleAnimator.easing.type": "be64a6d09c4b",
+    "qml/Travel.qml#ScaleAnimator.from": "700635d3404e",
+    "qml/Travel.qml#ScaleAnimator.target": "8d6b4dba93bd",
+    "qml/Travel.qml#ScaleAnimator.to": "01253869bb40",
+    "qml/Travel.qml#XAnimator": "31555b1d437c",
+    "qml/Travel.qml#XAnimator.duration": "c600df78f17c",
+    "qml/Travel.qml#XAnimator.easing.bezierCurve": "0773440496ca",
+    "qml/Travel.qml#XAnimator.easing.type": "be64a6d09c4b",
+    "qml/Travel.qml#XAnimator.from": "2b7c6a70305f",
+    "qml/Travel.qml#XAnimator.target": "8d6b4dba93bd",
+    "qml/Travel.qml#XAnimator.to": "b3db76632de0",
+    "qml/Travel.qml#YAnimator": "341f1453389f",
+    "qml/Travel.qml#YAnimator.duration": "c600df78f17c",
+    "qml/Travel.qml#YAnimator.easing.bezierCurve": "cdb50ec43524",
+    "qml/Travel.qml#YAnimator.easing.type": "be64a6d09c4b",
+    "qml/Travel.qml#YAnimator.from": "03c8b808f0de",
+    "qml/Travel.qml#YAnimator.target": "8d6b4dba93bd",
+    "qml/Travel.qml#YAnimator.to": "65f9f1f88017",
+    "qml/Travel.qml#across": "26edd82e8e2b",
+    "qml/Travel.qml#down": "ab02b0203401",
+    "qml/Travel.qml#go": "8e21bf522e89",
+    "qml/Travel.qml#item": "71d775ef7a2f",
+    "qml/Travel.qml#legs": "852c272e38b4",
+    "qml/Travel.qml#onToScaleChanged": "2e412cd4d283",
+    "qml/Travel.qml#onToXChanged": "bf8e371d4aad",
+    "qml/Travel.qml#onToYChanged": "95aaa6ad4696",
+    "qml/Travel.qml#put": "22ae3e6c1e37",
+    "qml/Travel.qml#ready": "26ad3c336137",
+    "qml/Travel.qml#send": "0eaab44102bc",
+    "qml/Travel.qml#size": "04eda80807ec",
+    "qml/Travel.qml#still": "99a6671996bc",
+    "qml/Travel.qml#toScale": "a0c8004d84d3",
+    "qml/Travel.qml#toX": "8c0bceb8bdb4",
+    "qml/Travel.qml#toY": "e5fa470ae2d3"
+   }
+  },
+  "README#credits": {
+   "text": "12facabc9bd8",
+   "code": {}
+  },
+  "README#documentation": {
+   "text": "1fc3edb51922",
+   "code": {}
+  },
+  "README#license": {
+   "text": "b97bc4532fbc",
+   "code": {
+    "LICENSE": "e9a502e40a2d"
+   }
+  },
+  "README#torph-qml": {
+   "text": "872885249879",
+   "code": {
+    "docs/gallery.webp": "610ff9d7c7ac"
+   }
+  },
+  "README#usage": {
+   "text": "b3e02f45b37e",
+   "code": {
+    "package.json#files": "503075430b76",
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/TorphText.qml#text": "97b2509c1f35",
+    "qml/morph.js": "2c52e547dfb8"
+   }
+  },
+  "Your-own-movements#a-common-first-frame": {
+   "text": "818bd7b22994",
+   "code": {
+    "qml/TintText.qml#before.start": "e4b895387c26",
+    "qml/motion.js": "2c52e547dfb8",
+    "qml/motion.js#drawn": "9b17d19d8fb3",
+    "qml/motion.js#frame": "e22d396b8088",
+    "qml/motion.js#watch": "744fa69ddc53"
+   }
+  },
+  "Your-own-movements#curves": {
+   "text": "21b6b27ed68d",
+   "code": {
+    "qml/motion.js": "2c52e547dfb8",
+    "qml/motion.js#clamp": "46a67fdc3caf",
+    "qml/motion.js#curve": "6887553385be",
+    "qml/motion.js#duration": "bc985e96263b",
+    "qml/motion.js#fade": "3004e8ccad12",
+    "qml/motion.js#faded": "9000f904e576",
+    "qml/motion.js#made": "8b38a2ddada1",
+    "qml/motion.js#place": "210035671d24",
+    "qml/motion.js#speed": "3d2ab8839645",
+    "qml/motion.js#spline": "fa7180c2af30",
+    "qml/motion.js#stiffness": "0a6bdcb6547e",
+    "qml/motion.js#straight": "3bffa0287be8",
+    "qml/motion.js#when": "1ce5177ce3b4"
+   }
+  },
+  "Your-own-movements#legs": {
+   "text": "a6275a22f2da",
+   "code": {
+    "qml/TintText.qml#before.start": "e4b895387c26",
+    "qml/TintText.qml#fade.from": "1274f31db897",
+    "qml/motion.js": "2c52e547dfb8",
+    "qml/motion.js#aim": "ede7c59c2433",
+    "qml/motion.js#clamp": "46a67fdc3caf",
+    "qml/motion.js#done": "3765b27347aa",
+    "qml/motion.js#duration": "bc985e96263b",
+    "qml/motion.js#frame": "e22d396b8088",
+    "qml/motion.js#next": "e1732dc61390",
+    "qml/motion.js#place": "210035671d24",
+    "qml/motion.js#rest": "199565d91a4a",
+    "qml/motion.js#speed": "3d2ab8839645",
+    "qml/motion.js#stiffness": "0a6bdcb6547e"
+   }
+  },
+  "Your-own-movements#other-functions": {
+   "text": "80a01fa7d17c",
+   "code": {
+    "qml/Travel.qml#toScale": "a0c8004d84d3",
+    "qml/Travel.qml#toX": "8c0bceb8bdb4",
+    "qml/Travel.qml#toY": "e5fa470ae2d3",
+    "qml/motion.js": "2c52e547dfb8",
+    "qml/motion.js#mixed": "350cc925bffc",
+    "qml/motion.js#settled": "c85e9e68e9de"
+   }
+  },
+  "Your-own-movements#your-own-movements": {
+   "text": "8365a1d19f49",
+   "code": {
+    "qml/TintText.qml": "d36afb4bb09b",
+    "qml/TorphText.qml": "e65240b9bbaf",
+    "qml/Travel.qml": "7e4a99d6718e",
+    "qml/morph.js": "2c52e547dfb8",
+    "qml/motion.js": "2c52e547dfb8"
+   }
+  },
+  "_Sidebar": {
+   "text": "7b86cd23d169",
+   "code": {}
+  },
+  "wiki.json": {
+   "text": "6327ed73b77f",
+   "code": {}
   }
+ }
 }

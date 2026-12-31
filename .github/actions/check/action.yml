@@ -29,13 +29,15 @@ runs:
     - id: lock
       shell: bash
       run: echo "wiki=$(jq -r .wiki wiki.lock.json)" >> "$GITHUB_OUTPUT"
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
       with:
         repository: ${{ github.repository }}.wiki
         ref: ${{ steps.lock.outputs.wiki }}
         path: .wiki
     - shell: bash
       run: bun run wiki check
+    - shell: bash
+      run: bun run wiki eval
     - shell: bash
       run: |
         bun pm pack

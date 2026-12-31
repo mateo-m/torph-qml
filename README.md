@@ -29,9 +29,13 @@ Change `text`, and it morphs.
 
 ## Documentation
 
+<!-- code: none -->
+
 Everything else is in the [wiki](https://github.com/mateo-m/torph-qml/wiki): [getting started](https://github.com/mateo-m/torph-qml/wiki/Getting-started), [all options](https://github.com/mateo-m/torph-qml/wiki/Options), [numbers](https://github.com/mateo-m/torph-qml/wiki/Numbers), and [development](https://github.com/mateo-m/torph-qml/wiki/Development).
 
 ## Credits
+
+<!-- code: none -->
 
 [Lochie Axon](https://github.com/lochie) made [Torph](https://github.com/lochie/torph). If you like this port, star the original and follow [Lochie on Twitter](https://twitter.com/lochieaxon). Torph thanks [Benji](https://x.com/benjitaylor) for its name and for the method in [Family Values](https://benji.org/family-values). Lochie did not make this port and does not endorse it.
 
