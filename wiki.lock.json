@@ -128,7 +128,7 @@
     "tools/record.py#PARTS": "f58315484e96",
     "tools/record.py#RATE": "d9a242965c1f",
     "tools/record.py#SCALE": "6dcabee46d28",
-    "tools/record.py#STAGE": "271452d8898e",
+    "tools/record.py#STAGE": "42c4ae51e7a7",
     "tools/record.py#app": "0f1467431a5b",
     "tools/record.py#encoders": "701a4986fcdc",
     "tools/record.py#frames": "bc0a20e95c96",
@@ -137,7 +137,7 @@
     "tools/record.py#take": "9e6f10d0e216",
     "tools/record.py#taken": "9299f5148256",
     "tools/record.py#view": "77d0942fd7ce",
-    "tools/record.py#{code, copy, file, folder, name}": "68088d137d6c",
+    "tools/record.py#{code, copy, file, folder, name}": "920db229c48c",
     "tools/record.py#{encoder}": "23dcc0d9f71d"
    }
   },
@@ -255,7 +255,7 @@
   "Numbers#numbers": {
    "text": "5f7e6f68cf2f",
    "code": {
-    "docs/numbers.webp": "648cb6439a75",
+    "docs/numbers.webp": "b7b5aeaad1db",
     "qml/TorphText.qml": "d894282a3844",
     "qml/TorphText.qml#text": "49360e61a12f"
    }
@@ -273,7 +273,7 @@
   "Options#tinttext": {
    "text": "8a54ecb70199",
    "code": {
-    "docs/colours.webp": "d1d3dfe05a0c",
+    "docs/colours.webp": "862716f31e9a",
     "qml/TintText.qml": "4c622b76a217",
     "qml/TintText.qml#Component.onCompleted": "a7b5393f6c1e",
     "qml/TintText.qml#before": "e4970ff37632",
@@ -474,7 +474,7 @@
   "README#torph-qml": {
    "text": "872885249879",
    "code": {
-    "docs/gallery.webp": "610ff9d7c7ac"
+    "docs/gallery.webp": "dcb3e106ead6"
    }
   },
   "README#usage": {

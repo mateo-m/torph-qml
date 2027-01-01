@@ -40,7 +40,7 @@ import "qml/motion.js" as Motion
 
 Item {
     property real seconds: 0
-    onSecondsChanged: Motion.time = 1000 * seconds
+    onSecondsChanged: Motion.recordedTime = 1000 * seconds
 
     width: 960 * %d
     height: 540 * %d
@@ -76,9 +76,9 @@ with tempfile.TemporaryDirectory() as folder:
         shutil.copytree(root / name, copy / name)
     for file in (copy / "qml").iterdir():
         code = file.read_text(encoding="utf-8")
-        file.write_text(code.replace("Date.now()", "time" if file.name == "motion.js" else "Motion.time"), encoding="utf-8")
+        file.write_text(code.replace("Date.now()", "recordedTime" if file.name == "motion.js" else "Motion.recordedTime"), encoding="utf-8")
     with open(copy / "qml/motion.js", "a", encoding="utf-8") as file:
-        file.write("var time = 1;\n")
+        file.write("var recordedTime = 1;\n")
     (copy / "stage.qml").write_text(STAGE, encoding="utf-8")
     view.setSource(QUrl.fromLocalFile(str(copy / "stage.qml")))
 if view.status() != QQuickView.Ready:
