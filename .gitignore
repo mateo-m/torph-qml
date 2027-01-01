@@ -3,6 +3,6 @@ node_modules/
 *.zip
 !vendor/*.tgz
 .wiki/
-.wiki-examples/
+.wiki-check-*
 tests/server.js
 tools/__pycache__/
