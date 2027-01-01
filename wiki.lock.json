@@ -294,6 +294,7 @@
     "qml/TintText.qml#before.ready": "661fec3d43e5",
     "qml/TintText.qml#before.renderType": "35512097c658",
     "qml/TintText.qml#before.rightPadding": "ad67824baa50",
+    "qml/TintText.qml#before.start": "03a4f7fdd92c",
     "qml/TintText.qml#before.text": "0548c653688a",
     "qml/TintText.qml#before.textFormat": "af55903075f7",
     "qml/TintText.qml#before.topPadding": "d45a835c18f4",
@@ -302,6 +303,7 @@
     "qml/TintText.qml#before.wrapMode": "fbedf4b35789",
     "qml/TintText.qml#colorDuration": "fd28102f017c",
     "qml/TintText.qml#fade": "a4acbb3f9c51",
+    "qml/TintText.qml#fade.from": "f57a8e765ab9",
     "qml/TintText.qml#fade.target": "47eadd55e823",
     "qml/TintText.qml#fade.to": "ec8761e183aa",
     "qml/TintText.qml#onColorChanged": "a2edebb874f7"
@@ -421,7 +423,6 @@
   "Options#travel": {
    "text": "9ec481a68241",
    "code": {
-    "qml/TorphText.qml#line.Item": "38abff2772a9",
     "qml/Travel.qml": "576184096e3d",
     "qml/Travel.qml#Component.onCompleted": "4af22d5aa28a",
     "qml/Travel.qml#ScaleAnimator": "83b527dc2196",
@@ -494,7 +495,6 @@
   "Your-own-movements#a-common-first-frame": {
    "text": "818bd7b22994",
    "code": {
-    "qml/TintText.qml#before.start": "03a4f7fdd92c",
     "qml/motion.js": "77ffd13de724",
     "qml/motion.js#drawn": "20c5f0ea4802",
     "qml/motion.js#frame": "c606031e1e91",
@@ -522,8 +522,10 @@
   "Your-own-movements#legs": {
    "text": "a6275a22f2da",
    "code": {
-    "qml/TintText.qml#before.start": "03a4f7fdd92c",
-    "qml/TintText.qml#fade.from": "f57a8e765ab9",
+    "qml/Travel.qml#ScaleAnimator.from": "e487068d63b4",
+    "qml/Travel.qml#XAnimator.from": "76b37b702db0",
+    "qml/Travel.qml#YAnimator.from": "719b3d6672dd",
+    "qml/Travel.qml#legs": "10e1e74359f0",
     "qml/motion.js": "77ffd13de724",
     "qml/motion.js#aim": "4622b8a5d19d",
     "qml/motion.js#clamp": "b00b4e92625b",
