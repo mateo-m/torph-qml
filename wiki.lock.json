@@ -122,7 +122,7 @@
   "Development#recordings": {
    "text": "dc5cd68b10de",
    "code": {
-    "tools/record.py": "09a9c628c9b6",
+    "tools/record.py": "295bbdf71047",
     "tools/record.py#LEAD": "2f70d0a0cdff",
     "tools/record.py#LOOP": "4ff794bd8a79",
     "tools/record.py#PARTS": "f58315484e96",
@@ -136,7 +136,9 @@
     "tools/record.py#start_encoder": "d5e76055fcb1",
     "tools/record.py#take": "9e6f10d0e216",
     "tools/record.py#taken": "9299f5148256",
-    "tools/record.py#view": "77d0942fd7ce"
+    "tools/record.py#view": "77d0942fd7ce",
+    "tools/record.py#{code, copy, file, folder, name}": "68088d137d6c",
+    "tools/record.py#{encoder}": "23dcc0d9f71d"
    }
   },
   "Development#release": {
