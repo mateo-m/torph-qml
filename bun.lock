@@ -24,6 +24,6 @@
 
     "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
 
-    "wiki-check": ["wiki-check@vendor/wiki-check-0.1.0.tgz", { "dependencies": { "marked": "18.4.5", "typescript": "5.9.3" }, "bin": { "wiki-check": "dist/cli.js" } }, "sha512-vtioGzcfEGi6I/oRIbmW1f6bZLjOqrwi5eOEaU7Q0qVqhHLpzbSVaPYL9GSA3iEsnVDOMT/hVwnKd3bvumxvTw=="],
+    "wiki-check": ["wiki-check@vendor/wiki-check-0.1.0.tgz", { "dependencies": { "marked": "18.4.5", "typescript": "5.9.3" }, "bin": { "wiki-check": "dist/cli.js" } }, "sha512-PYjz6KtSnZB5ADGgAerHE32TJ3JYxEFwGZbhY/T/vR2+T9Nhj1ynhPVLTEtCxEuMxEXkTOGAgzp7kvoICI0Dxw=="],
   }
 }

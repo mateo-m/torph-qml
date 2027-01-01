@@ -10,7 +10,7 @@
   "qml/TintText.qml": "",
   "qml/TorphText.qml": "",
   "qml/Travel.qml": "",
-  "qml/morph.js": "75f65d13a078",
+  "qml/morph.js": "fecd6c698286",
   "qml/motion.js": "de7af0ccdeb0",
   "qml/qmldir": "",
   "wiki.json": "145b74a299af"
@@ -171,8 +171,7 @@
    "code": {
     "qml/TorphText.qml": "d894282a3844",
     "qml/TorphText.qml#align": "350598153b58",
-    "qml/TorphText.qml#text": "49360e61a12f",
-    "qml/morph.js": "77ffd13de724"
+    "qml/TorphText.qml#text": "49360e61a12f"
    }
   },
   "Getting-started#colours": {
@@ -188,7 +187,6 @@
     "qml/TorphText.qml": "d894282a3844",
     "qml/TorphText.qml#still": "7ecb1f7ceab0",
     "qml/Travel.qml": "576184096e3d",
-    "qml/morph.js": "77ffd13de724",
     "qml/motion.js#duration": "061ddc1d1ef7"
    }
   },
@@ -203,7 +201,6 @@
    "code": {
     "example/Gallery.qml#Column.Repeater.Item.TorphText": "dc1e2afd0467",
     "qml/TorphText.qml": "d894282a3844",
-    "qml/morph.js": "77ffd13de724",
     "tests/tst_tint.qml#label.TorphText": "1aad6e85ca2a",
     "tests/tst_torph.qml#label.TorphText": "33b635228d8f",
     "tests/tst_torph.qml#tightLabel.TorphText": "3afa86a96bd8"
@@ -222,8 +219,7 @@
    "text": "3e00c449fee1",
    "code": {
     "qml/TorphText.qml": "d894282a3844",
-    "qml/TorphText.qml#text": "49360e61a12f",
-    "qml/morph.js": "77ffd13de724"
+    "qml/TorphText.qml#text": "49360e61a12f"
    }
   },
   "Home": {
@@ -231,8 +227,7 @@
    "code": {
     "qml/TintText.qml": "4c622b76a217",
     "qml/TorphText.qml": "d894282a3844",
-    "qml/Travel.qml": "576184096e3d",
-    "qml/morph.js": "77ffd13de724"
+    "qml/Travel.qml": "576184096e3d"
    }
   },
   "Numbers#formatting": {
@@ -260,8 +255,7 @@
    "code": {
     "docs/numbers.webp": "648cb6439a75",
     "qml/TorphText.qml": "d894282a3844",
-    "qml/TorphText.qml#text": "49360e61a12f",
-    "qml/morph.js": "77ffd13de724"
+    "qml/TorphText.qml#text": "49360e61a12f"
    }
   },
   "Options#limits": {
@@ -312,7 +306,6 @@
   "Options#torphtext": {
    "text": "8151e357daa4",
    "code": {
-    "qml/TintText.qml#fade": "a4acbb3f9c51",
     "qml/TorphText.qml": "d894282a3844",
     "qml/TorphText.qml#align": "350598153b58",
     "qml/TorphText.qml#bottomPadding": "6639bba3279f",
@@ -415,9 +408,7 @@
     "qml/morph.js#pieces": "f57d0c30168c",
     "qml/morph.js#rolls": "88ce480400f2",
     "qml/morph.js#shared": "68d593eaed84",
-    "qml/morph.js#words": "7db7745ed732",
-    "qml/motion.js#place": "096c3c1ae138",
-    "qml/motion.js#stiffness": "b991c255ce55"
+    "qml/morph.js#words": "7db7745ed732"
    }
   },
   "Options#travel": {
@@ -488,8 +479,7 @@
    "text": "b3e02f45b37e",
    "code": {
     "qml/TorphText.qml": "d894282a3844",
-    "qml/TorphText.qml#text": "49360e61a12f",
-    "qml/morph.js": "77ffd13de724"
+    "qml/TorphText.qml#text": "49360e61a12f"
    }
   },
   "Your-own-movements#a-common-first-frame": {
@@ -556,7 +546,6 @@
     "qml/TintText.qml": "4c622b76a217",
     "qml/TorphText.qml": "d894282a3844",
     "qml/Travel.qml": "576184096e3d",
-    "qml/morph.js": "77ffd13de724",
     "qml/motion.js": "77ffd13de724"
    }
   },
